@@ -123,7 +123,7 @@ def modcrop(x: th.Tensor, scale: int) -> th.Tensor:
 
 def to01quant(x: th.Tensor) -> th.Tensor:
     x = (x + 1) / 2
-    return (x * 255).clamp(0, 255) / 255
+    return (x * 255).clamp(0, 255).round() / 255
 
 
 def bicubic_down_sx(x: th.Tensor, s: int) -> th.Tensor:
