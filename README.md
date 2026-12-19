@@ -1,8 +1,8 @@
-# [Trustworthy Image Super-Resolution via Generative Pseudoinverse](https://openreview.net/forum?id=UsYosqkokz)
+# [Trustworthy Image Super-Resolution via Generative Pseudoinverse](https://arxiv.org/abs/2505.12375)
 Andreas Floros, Seyed-Mohsen Moosavi-Dezfooli, Pier Luigi Dragotti
 
 ## Abstract
-We consider the problem of trustworthy image restoration, taking the form of a constrained optimization over the prior density. To this end, we develop generative models for the task of image super-resolution that respect the degradation process and that can be made asymptotically consistent with the low-resolution measurements, outperforming existing methods by a large margin in that respect.
+We consider the problem of trustworthy image restoration, taking the form of constrained sampling from the prior density. To this end, we develop generative models for the task of image super-resolution that respect the degradation process and that can be made asymptotically consistent with the low-resolution measurements, outperforming existing methods by a large margin in that respect.
 
 <div align="center">
   <table>
